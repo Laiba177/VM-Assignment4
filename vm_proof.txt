@@ -1,0 +1,8 @@
+]633;E;echo "=== System ===";530f992a-76c2-4580-ac54-7da18ec98a21]633;C=== System ===
+Linux codespaces-ae3ad2 6.8.0-1073-azure #82~22.04.1-Ubuntu SMP Tue Oct 27 22:13:07 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+=== Virtualization ===
+Virtualization:                          AMD-V
+Virtualization type:                     full
+crw-rw---- 1 root 109 10, 232 Dec 18 05:14 /dev/kvm
+=== Docker ===
+Docker version 29.9.2-2, build a82e528901260c8df6073311379eac65f92db204
